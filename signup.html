@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#031236">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='860 460 663 832'%3E%3Cpath d='M1189 465 L1110 513 L1037 547 L970 570 L921 582 L866 591 L865 773 L866 849 L877 917 L890 959 L901 990 L939 1065 L971 1112 L998 1144 L1044 1189 L1100 1234 L1149 1265 L1190 1286 L1203 1282 L1248 1257 L1296 1225 L1323 1203 L1355 1174 L1384 1144 L1408 1115 L1442 1066 L1468 1017 L1486 976 L1497 946 L1508 906 L1515 860 L1518 828 L1518 608 L1517 591 L1444 578 L1393 564 L1355 551 L1272 513 L1194 465Z' fill='%23226BE8'/%3E%3Ccircle cx='1191' cy='876' r='222.4' fill='none' stroke='%23ADD3FE' stroke-width='41.3'/%3E%3Cpath d='M1061 892L1109 842L1160 893L1281 779L1327 824L1159 990Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script src="js/splash.js"></script>
+<title>Create your account | Payvey</title>
+<!-- seo:start -->
+<meta name="description" content="Join Payvey, choose a plan and start answering curated surveys, with a personal report after each one.">
+<link rel="canonical" href="https://payvey.netlify.app/signup.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Payvey">
+<meta property="og:title" content="Create your account | Payvey">
+<meta property="og:description" content="Join Payvey, choose a plan and start answering curated surveys, with a personal report after each one.">
+<meta property="og:url" content="https://payvey.netlify.app/signup.html">
+<meta property="og:image" content="https://payvey.netlify.app/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://payvey.netlify.app/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Payvey: premium surveys for members. Answer better surveys, see where you stand.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Create your account | Payvey">
+<meta name="twitter:description" content="Join Payvey, choose a plan and start answering curated surveys, with a personal report after each one.">
+<meta name="twitter:image" content="https://payvey.netlify.app/assets/og-image.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="adm-body pg-auth pg-form" data-theme="glass" data-theme-key="payvey_member_theme">
+<script>try{var t=localStorage.getItem('payvey_member_theme');if(t==='ember'||t==='night')document.body.setAttribute('data-theme',t);}catch(e){}</script>
+<div class="auth">
+  <aside class="auth-side">
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="860 460 663 832" width="26" height="32" aria-hidden="true"><path d="M1189 465 L1110 513 L1037 547 L970 570 L921 582 L866 591 L865 773 L866 849 L877 917 L890 959 L901 990 L939 1065 L971 1112 L998 1144 L1044 1189 L1100 1234 L1149 1265 L1190 1286 L1203 1282 L1248 1257 L1296 1225 L1323 1203 L1355 1174 L1384 1144 L1408 1115 L1442 1066 L1468 1017 L1486 976 L1497 946 L1508 906 L1515 860 L1518 828 L1518 608 L1517 591 L1444 578 L1393 564 L1355 551 L1272 513 L1194 465Z" fill="#226BE8"/><circle cx="1191" cy="876" r="222.4" fill="none" stroke="#ADD3FE" stroke-width="41.3"/><path d="M1061 892L1109 842L1160 893L1281 779L1327 824L1159 990Z" fill="#fff"/></svg><span class="wm">Pay<b>vey</b></span></a>
+    <div>
+      <h2>Join a library of surveys worth finishing.</h2>
+      <ul>
+        <li>Short surveys, reviewed before they go live</li>
+        <li>A personal report after every survey</li>
+        <li>Change or cancel your plan any time</li>
+      </ul>
+    </div>
+    <small>Your card details are never stored in full.</small>
+  </aside>
+
+  <main class="auth-main">
+    <button type="button" class="ic" id="admTheme" aria-label="Switch theme"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <div class="auth-box">
+      <h1>Create your account</h1>
+      <p class="sub">You will choose a plan on the next step.</p>
+      <div id="formAlert"></div>
+      <form id="signupForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <div class="err" data-for="name"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <div class="err" data-for="email"></div>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" required>
+          <div class="meter"><i id="meter"></i></div>
+          <div class="hint" id="meterText">Use at least 8 characters with a number.</div>
+          <div class="err" data-for="password"></div>
+        </div>
+        <div class="field">
+          <label class="check"><input type="checkbox" id="terms"><span>I am 18 or older, and I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms of Service</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+          <div class="err" data-for="terms"></div>
+        </div>
+        <button class="btn btn-ink btn-lg btn-block" type="submit">Create account and continue</button>
+      </form>
+      <p class="auth-alt">Already a member? <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+</div>
+<script src="js/store.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/anim.js"></script>
+<script src="js/admin-ui.js"></script>
+</body>
+</html>

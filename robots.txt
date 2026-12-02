@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /dashboard.html
+Disallow: /checkout.html
+Disallow: /plans.html
+Disallow: /survey.html
+Disallow: /verify.html
+Disallow: /forgot.html
+
+Sitemap: https://payvey.netlify.app/sitemap.xml

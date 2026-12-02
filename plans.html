@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#031236">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='860 460 663 832'%3E%3Cpath d='M1189 465 L1110 513 L1037 547 L970 570 L921 582 L866 591 L865 773 L866 849 L877 917 L890 959 L901 990 L939 1065 L971 1112 L998 1144 L1044 1189 L1100 1234 L1149 1265 L1190 1286 L1203 1282 L1248 1257 L1296 1225 L1323 1203 L1355 1174 L1384 1144 L1408 1115 L1442 1066 L1468 1017 L1486 976 L1497 946 L1508 906 L1515 860 L1518 828 L1518 608 L1517 591 L1444 578 L1393 564 L1355 551 L1272 513 L1194 465Z' fill='%23226BE8'/%3E%3Ccircle cx='1191' cy='876' r='222.4' fill='none' stroke='%23ADD3FE' stroke-width='41.3'/%3E%3Cpath d='M1061 892L1109 842L1160 893L1281 779L1327 824L1159 990Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script src="js/splash.js"></script>
+<title>Choose your plan | Payvey</title>
+<!-- seo:start -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="adm-body pg-form" data-theme="glass" data-theme-key="payvey_member_theme">
+<script>try{var t=localStorage.getItem('payvey_member_theme');if(t==='ember'||t==='night')document.body.setAttribute('data-theme',t);}catch(e){}</script>
+<div class="adm"><div class="adm-frame">
+  <header class="adm-bar"><a class="brand" href="index.html"><svg class="brand-mark" viewBox="860 460 663 832" width="26" height="32" aria-hidden="true"><path d="M1189 465 L1110 513 L1037 547 L970 570 L921 582 L866 591 L865 773 L866 849 L877 917 L890 959 L901 990 L939 1065 L971 1112 L998 1144 L1044 1189 L1100 1234 L1149 1265 L1190 1286 L1203 1282 L1248 1257 L1296 1225 L1323 1203 L1355 1174 L1384 1144 L1408 1115 L1442 1066 L1468 1017 L1486 976 L1497 946 L1508 906 L1515 860 L1518 828 L1518 608 L1517 591 L1444 578 L1393 564 L1355 551 L1272 513 L1194 465Z" fill="#226BE8"/><circle cx="1191" cy="876" r="222.4" fill="none" stroke="#ADD3FE" stroke-width="41.3"/><path d="M1061 892L1109 842L1160 893L1281 779L1327 824L1159 990Z" fill="#fff"/></svg><span class="wm">Pay<b>vey</b></span></a>
+    <div class="adm-tools" style="margin-left:auto">
+      <a class="btn btn-line" id="backDash" href="dashboard.html" hidden>Dashboard</a>
+      <select class="cur-sel" id="curSel" aria-label="Currency"></select>
+      <button type="button" class="ic" id="admTheme" aria-label="Switch theme"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <div class="adm-me" id="admMe"><button type="button" class="av" id="meBtn" aria-label="Account menu" aria-haspopup="true" aria-expanded="false">A</button><div class="me-pop"><strong id="meName"></strong><span id="meEmail"></span><button type="button" id="admOut">Log out</button></div></div>
+    </div>
+  </header>
+  <main class="adm-main">
+    <header class="adm-top center"><div><h1>Choose your plan</h1><p id="lead">Pick the plan that fits how many surveys you want to take. You can change it later.</p></div></header>
+    <div id="notice" class="narrow"></div>
+    <div class="cyc-wrap"><div class="seg-ctl cycle" role="group" aria-label="Billing period" id="cycle">
+      <button type="button" data-c="monthly" aria-pressed="true">Monthly</button>
+      <button type="button" data-c="yearly" aria-pressed="false">Yearly<em id="save"></em></button>
+    </div></div>
+    <div class="plans" id="planGrid"></div>
+    <p class="center muted fine">Plans do not renew automatically. Prices are set in US dollars and shown in your currency. See the <a href="refunds.html">Refund Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+  </main>
+  <footer class="adm-foot"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a><span id="footMail"></span></footer></div><div class="theme-pill" role="group" aria-label="Theme"><button type="button" data-th="glass" aria-pressed="true"><i></i>Glass</button><button type="button" data-th="ember" aria-pressed="false"><i></i>Ember</button><button type="button" data-th="night" aria-pressed="false"><i></i>Night</button></div></div>
+<script src="js/store.js"></script>
+<script>Q.boot(["js/plans.js", "js/admin-ui.js"]);</script>
+</body>
+</html>
